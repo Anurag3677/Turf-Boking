@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+body {
+  @apply m-0 text-slate-100;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(16, 185, 129, 0.16), transparent 38%),
+    radial-gradient(circle at 85% 10%, rgba(34, 197, 94, 0.14), transparent 32%),
+    radial-gradient(circle at 50% 80%, rgba(5, 150, 105, 0.12), transparent 45%),
+    linear-gradient(140deg, #020617 0%, #031b17 45%, #020617 100%);
+  background-attachment: fixed;
+}
+
+* {
+  @apply box-border;
+}
+
+input[type="date"] {
+  color-scheme: dark;
+}
+
+a {
+  @apply no-underline;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.8s ease-out both;
+}
